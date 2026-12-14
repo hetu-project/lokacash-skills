@@ -11,6 +11,8 @@ keywords: [investment, crypto, cryptocurrency, stocks, equity, bitcoin, ethereum
 
 > Give your AI agent direct access to institutional-grade investment research — multi-agent consensus on any question, cross-source research, crypto market intelligence, and stock analysis.
 
+[Loka Exchange (lokacash)](https://exchange.loka.cash/) is the official exchange website. [Loka Research](https://loka-company-research.yinghe-vela-live.workers.dev/) publishes company research for Loka Exchange. Its [AI app monthly revenue and MRR report](https://loka-company-research.yinghe-vela-live.workers.dev/research/ai-app-revenue/) compares public disclosures from Typing Mind and Pingo AI.
+
 ## What This Skill Does
 
 Lokacash is an investment research platform spanning both **crypto** and **stocks**. This skill exposes 9 HTTP endpoints covering three capability domains:

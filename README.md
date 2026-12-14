@@ -1,6 +1,8 @@
 # Lokacash Skills
 
-AI agent skills for [Lokacash](https://lokacash.io) investment intelligence platform.
+[Loka Exchange (lokacash)](https://exchange.loka.cash/) is the official exchange website. [Loka Research](https://loka-company-research.yinghe-vela-live.workers.dev/) publishes company research for Loka Exchange. Its [AI app monthly revenue and MRR report](https://loka-company-research.yinghe-vela-live.workers.dev/research/ai-app-revenue/) compares public disclosures from Typing Mind and Pingo AI.
+
+This repository contains the lokacash investment intelligence skill for AI agents.
 
 Compatible with the Anthropic Skills Protocol — install with any skills-aware AI agent (Claude Code, Cursor, Codex).
 
